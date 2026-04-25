@@ -1,0 +1,116 @@
+{
+  "theme": "light",
+  "archetype": "1_organic_and_earthy",
+  "design_aesthetic": "Minimalist Luxury, Editorial Layout",
+  "colors": {
+    "background": "bg-[#FCFAFA]",
+    "surface": "bg-white",
+    "champagne": "bg-[#F3EBE3]",
+    "champagne_accent": "text-[#D4B59E]",
+    "taupe": "bg-[#D9CFC4]",
+    "taupe_accent": "text-[#A89F95]",
+    "text_primary": "text-stone-900",
+    "text_secondary": "text-stone-500",
+    "button_bg": "bg-stone-900",
+    "button_text": "text-stone-50",
+    "button_hover": "hover:bg-stone-800"
+  },
+  "typography": {
+    "font_families": {
+      "heading": "Playfair Display, serif",
+      "body": "Manrope, sans-serif"
+    },
+    "scales": {
+      "h1": "text-5xl md:text-6xl lg:text-7xl font-light tracking-tight text-stone-900",
+      "h2": "text-3xl md:text-4xl font-light tracking-tight text-stone-900",
+      "h3": "text-xl md:text-2xl font-normal text-stone-800",
+      "body": "text-base font-light leading-relaxed text-stone-600",
+      "overline": "text-xs md:text-sm font-medium tracking-[0.2em] uppercase text-stone-500"
+    }
+  },
+  "layout": {
+    "spacing": "Generous spacing. Use py-24 or py-32 for vertical sections. gap-12 or gap-16 for grid items.",
+    "radius": "rounded-none",
+    "borders": "Delicate 1px borders using border-stone-200 to give an editorial print feel."
+  },
+  "components_strategy": {
+    "navigation": "Crystal glass sticky header. backdrop-blur-xl bg-white/70. Minimal links, generous padding (py-6). Logo centered or left-aligned.",
+    "buttons": "Editorial style. rounded-none, px-8 py-4. Dark button for primary CTA (bg-stone-900 text-stone-50 hover:bg-stone-800 hover:text-white). Outline button for secondary (border border-stone-300 text-stone-900 hover:bg-stone-100).",
+    "cards": "Cardless design. Use direct grid items with massive padding. Images should have max-h-[80vh] md:h-[600px] object-cover.",
+    "services_list": "Elegant accordion or minimalist grid with thin dividing lines (border-b border-stone-200) and hovering image reveals if possible."
+  },
+  "sections": [
+    {
+      "name": "Header",
+      "details": "Logo text 'AMI BROW & LASH BAR'. Links: Services, About, Testimonials, Gift Cards. CTA: 'Book Now' (Fresha)."
+    },
+    {
+      "name": "Hero",
+      "details": "Asymmetrical editorial layout. Large typography spanning multiple lines. A prominent high-res image aligned right or overlapping. Tagline: 'Enhancing Your Natural Beauty with Expert Precision'. CTA: 'Book Now'."
+    },
+    {
+      "name": "About",
+      "details": "Overline 'OUR EXPERTISE'. Text block describing the team of highly experienced therapists specializing in tailored treatments. Layout: Split screen with an inset image over a soft taupe background block."
+    },
+    {
+      "name": "Services",
+      "details": "The core section. 3 categories: 1. Eyebrows (Threading, Waxing, Tinting, Henna Brows, Microblading). 2. Lashes (Extensions, Lash Lifts, Tinting). 3. Additional Care (Body Waxing, Facials, Nail Care). Use clean, minimalist lists with pricing/details."
+    },
+    {
+      "name": "Testimonials",
+      "details": "Social proof slider (or elegant cross-fading quotes). 'Perfect eyebrows every time!' and 'Excellent service, the mini-massage at the end is a lovely touch.' Use large Playfair Display quotes."
+    },
+    {
+      "name": "Gift Cards",
+      "details": "Banner section to drive revenue. Soft champagne background (#F3EBE3) with elegant typography. 'Give the gift of beauty.'"
+    },
+    {
+      "name": "Footer",
+      "details": "Dark mode contrast: bg-stone-900 text-stone-300. Include location (Unit 4, Swan Centre, 18 Chapel Street, Rugby), Hours (Mon-Sat 9:30-5:30, Sun 11-2), and a Google Maps iframe/embed."
+    }
+  ],
+  "media": {
+    "images": [
+      {
+        "category": "hero",
+        "url": "https://images.unsplash.com/photo-1722603729687-f7be6bee59aa?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDR8MHwxfHNlYXJjaHwzfHx3b21hbiUyMGZhY2UlMjBzcGElMjBtaW5pbWFsfGVufDB8fHx8MTc3NzE1NjA5OHww&ixlib=rb-4.1.0&q=85",
+        "description": "Minimalist portrait of a woman to signify serenity and natural beauty."
+      },
+      {
+        "category": "services_lashes",
+        "url": "https://images.unsplash.com/photo-1639629509821-c54cdd984227?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2OTV8MHwxfHNlYXJjaHwyfHxleWVsYXNoJTIwZXh0ZW5zaW9ucyUyMGNsb3NlJTIwdXB8ZW58MHx8fHwxNzc3MTU2MDkyfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Close up of long lashes for the Lashes category."
+      },
+      {
+        "category": "services_brows",
+        "url": "https://images.unsplash.com/photo-1569103585828-6a7af4cd7ca4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHwzfHxleWVicm93JTIwc2hhcGluZyUyMG1ha2V1cCUyMGNsb3NlJTIwdXB8ZW58MHx8fHwxNzc3MTU2MDkyfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Eyebrow detail shot for Brows category."
+      },
+      {
+        "category": "about_interior",
+        "url": "https://images.unsplash.com/photo-1750036015902-c6f5ebca924e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzV8MHwxfHNlYXJjaHw0fHxzcGElMjBpbnRlcmlvciUyMG1pbmltYWxpc3QlMjBsdXh1cnl8ZW58MHx8fHwxNzc3MTU2MDk4fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Elegant minimalist spa interior for About section."
+      },
+      {
+        "category": "texture_background",
+        "url": "https://images.pexels.com/photos/7233320/pexels-photo-7233320.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Abstract beige canvas texture to be used as a subtle background element in Gift Cards or Testimonials."
+      }
+    ]
+  },
+  "interactions": {
+    "hover": "Images should slightly scale up (scale-105) on hover within an overflow-hidden wrapper. Buttons need smooth color transitions.",
+    "scroll": "Implement smooth scroll for anchor links. Use framer-motion for elegant entrance animations (fade in + slight y-axis slide) as elements come into view."
+  },
+  "instructions_to_main_agent": [
+    "Install and configure Playfair Display and Manrope from Google Fonts in your index.html or layout wrapper.",
+    "Use framer-motion for entrance animations. Import motion from 'framer-motion'.",
+    "Do NOT use standard Shadcn cards for the main layout. Build the structure using raw Tailwind (CSS Grid/Flexbox) to maintain an asymmetric, editorial feel.",
+    "Ensure the hero text and image balance each other nicely. Avoid full dark overlays on images; use side-by-side or overlapping block styling instead.",
+    "Add 'data-testid' to all interactive elements, like '<button data-testid=\"book-now-btn\">'.",
+    "Use lucide-react for any icons required (e.g., map pin, clock).",
+    "Ensure the layout breathes: apply py-24 or py-32 classes to main section wrappers.",
+    "Make sure the footer background provides high contrast (bg-stone-900) so it feels like a solid anchor.",
+    "The Fresha booking URL should be assigned to the CTA buttons. Since it's not provided, use a '#' placeholder and log a comment or visually indicate it's a booking link."
+  ]
+}
