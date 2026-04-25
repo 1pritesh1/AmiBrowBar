@@ -17,7 +17,7 @@ import {
 import "./App.css";
 
 const FRESHA_URL =
-  "https://www.fresha.com/en-GB/a/ami-brow-and-lash-bar-rugby-unit-4-swan-centre-18-chapel-street-f6sk0jpn?pId=220139";
+  "https://www.fresha.com/en-GB/a/ami-brow-and-lash-bar-rugby-unit-4-swan-centre-18-chapel-street-f6sk0jpn/all-offer?venue=true&pId=220139";
 
 const NAV_LINKS = [
   { label: "About", href: "#about" },
@@ -51,7 +51,8 @@ const SERVICES = [
     description:
       "From a soft, classic flutter to a dramatic Russian volume set — lashes designed in proportion to your eye shape.",
     image:
-      "https://images.unsplash.com/photo-1722603729687-f7be6bee59aa?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDR8MHwxfHNlYXJjaHwzfHx3b21hbiUyMGZhY2UlMjBzcGElMjBtaW5pbWFsfGVufDB8fHx8MTc3NzE1NjA5OHww&ixlib=rb-4.1.0&q=85",
+      "https://customer-assets.emergentagent.com/job_lash-brow-lounge/artifacts/u4nk0yu8_Gemini_Generated_Image_3fyj9k3fyj9k3fyj.png",
+    imageObjectPosition: "50% 35%",
     items: [
       { name: "Classic Extensions", note: "One extension per natural lash." },
       { name: "Russian Volume", note: "Hand-made fans for full density." },
@@ -381,11 +382,11 @@ function About() {
 
             <div className="mt-12 grid grid-cols-3 gap-8 border-t border-stone-200 pt-8 max-w-2xl">
               <div data-testid="stat-experience">
-                <p className="font-serif-display text-3xl md:text-4xl text-stone-900 font-light">7+</p>
-                <p className="eyebrow mt-2">Years of craft</p>
+                <p className="font-serif-display text-3xl md:text-4xl text-stone-900 font-light">20+</p>
+                <p className="eyebrow mt-2">Years experience</p>
               </div>
               <div data-testid="stat-clients">
-                <p className="font-serif-display text-3xl md:text-4xl text-stone-900 font-light">12k</p>
+                <p className="font-serif-display text-3xl md:text-4xl text-stone-900 font-light">15k+</p>
                 <p className="eyebrow mt-2">Treatments</p>
               </div>
               <div data-testid="stat-rating">
@@ -420,6 +421,7 @@ function ServiceBlock({ service, index }) {
             src={service.image}
             alt={service.title}
             loading="lazy"
+            style={service.imageObjectPosition ? { objectPosition: service.imageObjectPosition } : undefined}
             className="w-full h-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.04]"
           />
         </div>
