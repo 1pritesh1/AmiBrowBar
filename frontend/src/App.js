@@ -50,7 +50,7 @@ const SERVICES = [
     description:
       "From a soft, classic flutter to a dramatic Russian volume set — lashes designed in proportion to your eye shape.",
     image:
-      "https://images.unsplash.com/photo-1639629509821-c54cdd984227?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2OTV8MHwxfHNlYXJjaHwyfHxleWVsYXNoJTIwZXh0ZW5zaW9ucyUyMGNsb3NlJTIwdXB8ZW58MHx8fHwxNzc3MTU2MDkyfDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1722603729687-f7be6bee59aa?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDR8MHwxfHNlYXJjaHwzfHx3b21hbiUyMGZhY2UlMjBzcGElMjBtaW5pbWFsfGVufDB8fHx8MTc3NzE1NjA5OHww&ixlib=rb-4.1.0&q=85",
     items: [
       { name: "Classic Extensions", note: "One extension per natural lash." },
       { name: "Russian Volume", note: "Hand-made fans for full density." },
@@ -101,7 +101,7 @@ const TESTIMONIALS = [
 ];
 
 const HERO_IMAGE =
-  "https://images.unsplash.com/photo-1722603729687-f7be6bee59aa?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDR8MHwxfHNlYXJjaHwzfHx3b21hbiUyMGZhY2UlMjBzcGElMjBtaW5pbWFsfGVufDB8fHx8MTc3NzE1NjA5OHww&ixlib=rb-4.1.0&q=85";
+  "https://images.unsplash.com/photo-1639629509821-c54cdd984227?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2OTV8MHwxfHNlYXJjaHwyfHxleWVsYXNoJTIwZXh0ZW5zaW9ucyUyMGNsb3NlJTIwdXB8ZW58MHx8fHwxNzc3MTU2MDkyfDA&ixlib=rb-4.1.0&q=85";
 
 const ABOUT_IMAGE =
   "https://images.unsplash.com/photo-1750036015902-c6f5ebca924e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzV8MHwxfHNlYXJjaHw0fHxzcGElMjBpbnRlcmlvciUyMG1pbmltYWxpc3QlMjBsdXh1cnl8ZW58MHx8fHwxNzc3MTU2MDk4fDA&ixlib=rb-4.1.0&q=85";
@@ -280,7 +280,7 @@ function Hero() {
             <div className="relative overflow-hidden">
               <img
                 src={HERO_IMAGE}
-                alt="Close-up of a serene face, soft natural lashes and brows"
+                alt="Close-up of a defined eyebrow and long, full lashes"
                 className="w-full h-[420px] sm:h-[520px] lg:h-[640px] object-cover"
                 loading="eager"
               />
