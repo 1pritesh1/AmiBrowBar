@@ -793,6 +793,40 @@ function Footer() {
   );
 }
 
+/* --------------------------- Mobile Sticky Book CTA -------------------------- */
+function MobileStickyBook() {
+  const [show, setShow] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setShow(window.scrollY > 320);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  return (
+    <AnimatePresence>
+      {show && (
+        <motion.a
+          key="mobile-sticky-book"
+          href={FRESHA_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          data-testid="mobile-sticky-book-now-btn"
+          initial={{ opacity: 0, y: 24 }}
+          animate={{ opacity: 1, y: 0 }}
+          exit={{ opacity: 0, y: 24 }}
+          transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
+          className="lg:hidden fixed bottom-4 left-4 z-[60] inline-flex items-center gap-2 bg-stone-900 text-stone-50 px-5 py-3 text-[11px] tracking-[0.22em] uppercase shadow-[0_10px_30px_-10px_rgba(0,0,0,0.45)] hover:bg-stone-800"
+        >
+          Book Now
+          <ArrowUpRight className="h-3.5 w-3.5" />
+        </motion.a>
+      )}
+    </AnimatePresence>
+  );
+}
+
 /* ----------------------------------- App ---------------------------------- */
 function App() {
   return (
@@ -806,6 +840,7 @@ function App() {
         <GiftCards />
       </main>
       <Footer />
+      <MobileStickyBook />
     </div>
   );
 }
