@@ -817,7 +817,7 @@ function MobileStickyBook() {
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: 24 }}
           transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
-          className="lg:hidden fixed bottom-4 left-4 z-[60] inline-flex items-center gap-2 bg-stone-900 text-stone-50 px-5 py-3 text-[11px] tracking-[0.22em] uppercase shadow-[0_10px_30px_-10px_rgba(0,0,0,0.45)] hover:bg-stone-800"
+          className="lg:hidden fixed bottom-4 right-4 z-[60] inline-flex items-center gap-2 bg-stone-900 text-stone-50 px-5 py-3 text-[11px] tracking-[0.22em] uppercase shadow-[0_10px_30px_-10px_rgba(0,0,0,0.45)] hover:bg-stone-800"
         >
           Book Now
           <ArrowUpRight className="h-3.5 w-3.5" />
