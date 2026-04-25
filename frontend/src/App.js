@@ -101,7 +101,7 @@ const TESTIMONIALS = [
 ];
 
 const HERO_IMAGE =
-  "https://images.unsplash.com/photo-1639629509821-c54cdd984227?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2OTV8MHwxfHNlYXJjaHwyfHxleWVsYXNoJTIwZXh0ZW5zaW9ucyUyMGNsb3NlJTIwdXB8ZW58MHx8fHwxNzc3MTU2MDkyfDA&ixlib=rb-4.1.0&q=85";
+  "https://customer-assets.emergentagent.com/job_lash-brow-lounge/artifacts/fkjkem96_Gemini_Generated_Image_eb2ay5eb2ay5eb2a.png";
 
 const ABOUT_IMAGE =
   "https://images.unsplash.com/photo-1750036015902-c6f5ebca924e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzV8MHwxfHNlYXJjaHw0fHxzcGElMjBpbnRlcmlvciUyMG1pbmltYWxpc3QlMjBsdXh1cnl8ZW58MHx8fHwxNzc3MTU2MDk4fDA&ixlib=rb-4.1.0&q=85";
@@ -280,8 +280,8 @@ function Hero() {
             <div className="relative overflow-hidden">
               <img
                 src={HERO_IMAGE}
-                alt="Close-up of a defined eyebrow and long, full lashes"
-                className="w-full h-[420px] sm:h-[520px] lg:h-[640px] object-cover"
+                alt="Smiling client with beautifully defined brows in the studio"
+                className="w-full h-[420px] sm:h-[520px] lg:h-[640px] object-cover object-[70%_35%] scale-[1.15]"
                 loading="eager"
               />
             </div>
