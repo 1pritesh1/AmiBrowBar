@@ -725,7 +725,9 @@ function Footer() {
               </a>
               <div className="flex items-center gap-4 mt-4">
                 <a
-                  href="#"
+                  href="https://www.instagram.com/amibrowbar/"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   aria-label="Instagram"
                   data-testid="footer-instagram"
                   className="p-2 border border-stone-700 hover:border-stone-500 transition-colors"
@@ -733,7 +735,9 @@ function Footer() {
                   <Instagram className="h-4 w-4" strokeWidth={1.5} />
                 </a>
                 <a
-                  href="#"
+                  href="https://www.facebook.com/AmiBrowBar/"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   aria-label="Facebook"
                   data-testid="footer-facebook"
                   className="p-2 border border-stone-700 hover:border-stone-500 transition-colors"
