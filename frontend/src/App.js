@@ -716,12 +716,12 @@ function Footer() {
             <p className="eyebrow !text-stone-400 mt-10 mb-6">Contact</p>
             <div className="space-y-3 text-stone-200 text-[15px] font-light">
               <a
-                href="tel:+441788000000"
+                href="tel:+441788432306"
                 data-testid="footer-phone"
                 className="flex items-center gap-3 hover:text-white"
               >
                 <Phone className="h-4 w-4 text-[#D4B59E]" strokeWidth={1.5} />
-                01788 000 000
+                01788 432306
               </a>
               <div className="flex items-center gap-4 mt-4">
                 <a
