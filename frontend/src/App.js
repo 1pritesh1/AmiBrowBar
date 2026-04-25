@@ -16,7 +16,8 @@ import {
 } from "lucide-react";
 import "./App.css";
 
-const FRESHA_URL = "#book"; // Placeholder — swap with real Fresha URL
+const FRESHA_URL =
+  "https://www.fresha.com/en-GB/a/ami-brow-and-lash-bar-rugby-unit-4-swan-centre-18-chapel-street-f6sk0jpn?pId=220139";
 
 const NAV_LINKS = [
   { label: "About", href: "#about" },
@@ -158,6 +159,8 @@ function Nav() {
           <div className="flex items-center gap-3">
             <a
               href={FRESHA_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               data-testid="nav-book-now-btn"
               className="hidden md:inline-flex items-center gap-2 bg-stone-900 text-stone-50 px-6 py-3 text-[12px] tracking-[0.22em] uppercase hover:bg-stone-800 transition-colors"
             >
@@ -200,6 +203,8 @@ function Nav() {
               ))}
               <a
                 href={FRESHA_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                 data-testid="mobile-book-now-btn"
                 className="inline-flex items-center gap-2 bg-stone-900 text-stone-50 px-6 py-3 text-[12px] tracking-[0.22em] uppercase"
               >
@@ -254,6 +259,8 @@ function Hero() {
             <div className="mt-12 flex flex-wrap items-center gap-4">
               <a
                 href={FRESHA_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                 data-testid="hero-book-now-btn"
                 className="group inline-flex items-center gap-3 bg-stone-900 text-stone-50 px-8 py-4 text-[12px] tracking-[0.24em] uppercase hover:bg-stone-800 transition-colors"
               >
@@ -446,6 +453,8 @@ function ServiceBlock({ service, index }) {
 
         <a
           href={FRESHA_URL}
+          target="_blank"
+          rel="noopener noreferrer"
           data-testid={`service-book-${service.key}`}
           className="mt-10 inline-flex items-center gap-2 text-[12px] tracking-[0.24em] uppercase text-stone-900 border-b border-stone-400 pb-1 self-start hover:border-stone-900"
         >
@@ -614,6 +623,8 @@ function GiftCards() {
               <div className="mt-10 flex flex-wrap items-center gap-4">
                 <a
                   href={FRESHA_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   data-testid="gift-cards-buy-btn"
                   className="inline-flex items-center gap-3 bg-stone-900 text-stone-50 px-8 py-4 text-[12px] tracking-[0.24em] uppercase hover:bg-stone-800 transition-colors"
                 >
@@ -678,6 +689,8 @@ function Footer() {
             </h2>
             <a
               href={FRESHA_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               data-testid="footer-book-now-btn"
               className="mt-10 inline-flex items-center gap-3 bg-stone-50 text-stone-900 px-8 py-4 text-[12px] tracking-[0.24em] uppercase hover:bg-white transition-colors"
             >
