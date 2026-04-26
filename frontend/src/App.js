@@ -713,7 +713,7 @@ function Footer() {
               <p data-testid="footer-address">
                 Unit 4, Swan Centre
                 <br />
-                18 Chapel Street
+                Chapel Street
                 <br />
                 Rugby, CV21 3EB
               </p>
