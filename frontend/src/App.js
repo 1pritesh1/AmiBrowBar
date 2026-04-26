@@ -69,7 +69,8 @@ const SERVICES = [
     description:
       "Considered treatments to renew skin, soften hands and complete the ritual — performed in a calm, private setting.",
     image:
-      "https://images.unsplash.com/photo-1750036015902-c6f5ebca924e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzV8MHwxfHNlYXJjaHw0fHxzcGElMjBpbnRlcmlvciUyMG1pbmltYWxpc3QlMjBsdXh1cnl8ZW58MHx8fHwxNzc3MTU2MDk4fDA&ixlib=rb-4.1.0&q=85",
+      "https://customer-assets.emergentagent.com/job_lash-brow-lounge/artifacts/69uo0jtm_3514D8CE-1997-4AC6-B6F0-3C20ED55B15E.png",
+    imageObjectPosition: "60% 60%",
     items: [
       { name: "Body Waxing", note: "Underarms, legs, bikini & full body." },
       { name: "Microdermabrasion Facial", note: "Resurfacing for luminous skin." },
