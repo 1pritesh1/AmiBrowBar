@@ -305,19 +305,25 @@ function Hero() {
         </div>
 
         {/* Marquee strip */}
-        <div className="mt-20 md:mt-28 border-y border-stone-200 py-6 overflow-hidden">
-          <div className="flex flex-wrap items-center justify-between gap-x-12 gap-y-3 text-[12px] tracking-[0.22em] uppercase text-stone-500">
-            <span>Brow Lamination</span>
-            <span className="text-[#D4B59E]">◆</span>
-            <span>Russian Volume</span>
-            <span className="text-[#D4B59E]">◆</span>
-            <span>Henna Brows</span>
-            <span className="text-[#D4B59E]">◆</span>
-            <span>Microblading</span>
-            <span className="text-[#D4B59E]">◆</span>
-            <span>Lash Lift</span>
-            <span className="text-[#D4B59E]">◆</span>
-            <span>Microdermabrasion</span>
+        <div className="mt-20 md:mt-28 border-y border-stone-200 py-5 overflow-hidden" data-testid="hero-marquee">
+          <div className="flex w-max animate-marquee gap-12 text-[12px] tracking-[0.22em] uppercase text-stone-500 whitespace-nowrap">
+            {Array.from({ length: 2 }).map((_, dup) => (
+              <div key={dup} className="flex items-center gap-12 shrink-0" aria-hidden={dup === 1}>
+                {[
+                  "Brow Lamination",
+                  "Russian Volume",
+                  "Henna Brows",
+                  "Microblading",
+                  "Lash Lift",
+                  "Microdermabrasion",
+                ].map((label) => (
+                  <span key={`${dup}-${label}`} className="flex items-center gap-12 shrink-0">
+                    <span>{label}</span>
+                    <span className="text-[#D4B59E]">◆</span>
+                  </span>
+                ))}
+              </div>
+            ))}
           </div>
         </div>
       </div>
