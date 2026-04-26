@@ -35,7 +35,8 @@ const SERVICES = [
     description:
       "Tailored brow design that frames the face and complements your features — from precise threading to long-lasting microblading.",
     image:
-      "https://images.unsplash.com/photo-1569103585828-6a7af4cd7ca4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHwzfHxleWVicm93JTIwc2hhcGluZyUyMG1ha2V1cCUyMGNsb3NlJTIwdXB8ZW58MHx8fHwxNzc3MTU2MDkyfDA&ixlib=rb-4.1.0&q=85",
+      "https://customer-assets.emergentagent.com/job_lash-brow-lounge/artifacts/mv2m2158_746B9CA2-85BD-48D4-90DE-111ECC054CDD.png",
+    imageObjectPosition: "60% 50%",
     items: [
       { name: "Threading", note: "Hair-by-hair precision shaping." },
       { name: "Waxing", note: "Soft wax for clean definition." },
